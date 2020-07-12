@@ -56,4 +56,4 @@ Description = 10x Ranch Upgrade\n1x Master Ball\n900 PokéDollars\n3x Random Pok
 [100% Reward]
 Items = pixelmon:master_ball;10|pixelmon:rare_candy;100
 Commands = givemoney @player 10000
-Description = 10x Master Balls\n100x Rare Candies\n10000 PokéDollars```
+Description = 10x Master Balls\n100x Rare Candies\n10000 PokéDollars```d
