@@ -59,7 +59,6 @@ Commands = givemoney @player 10000
 Description = 10x Master Balls\n100x Rare Candies\n10000 PokéDollars
 ```
 \
-\
 Let's take a look at an example item reward.
 ```Ini
 [70% Reward]
