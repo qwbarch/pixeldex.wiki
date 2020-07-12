@@ -1,3 +1,6 @@
+Arguments with | means or, so pick one or the other value.\
+Example: **/pd rewards 40** - Shows reward list for 40% completion\
+⚠️Note: **/pd rewards** can be executed without arguments to show your upcoming available rewards\
 | Command     | Arguments                                       | Description                       | Permission               |
 |-------------|-------------------------------------------------|-----------------------------------|--------------------------|
 | /pd         |                                             | Base command                      | pixeldex.command.base    |
