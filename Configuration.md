@@ -1,5 +1,5 @@
 ### Default configuration
-```Ini
+```
 [Separators]
 #This value is what separates each item. Default: |
 Item Separator = |
@@ -60,7 +60,7 @@ Description = 10x Master Balls\n100x Rare Candies\n10000 PokéDollars
 ```
 \
 Let's take a look at an example reward.
-```Ini
+```
 [70% Reward]
 Items = pixelmon:ranch_upgrade;2|pixelmon:master_ball;1
 Commands = givemoney @player 700|pokegive @player random|pokegive @player random|pokegive @player random
