@@ -1,9 +1,58 @@
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin posuere ex ut mauris porttitor, eu pulvinar elit posuere. Vivamus sagittis hendrerit consectetur. Donec nulla sapien, vehicula quis nunc bibendum, molestie molestie nisi. Curabitur sed ornare metus. Suspendisse vestibulum sem at gravida rutrum. Proin blandit, odio a euismod fermentum, nisi ipsum tempor tellus, eget placerat erat magna eu elit. Vestibulum egestas condimentum scelerisque. Aliquam mattis sagittis vehicula. Morbi rutrum dolor sed enim malesuada condimentum. Cras elementum orci ut tellus dignissim placerat. Morbi vestibulum consequat varius. Sed nisl nibh, faucibus non malesuada sit amet, efficitur non magna. Sed dapibus lectus non ipsum sodales, id egestas dolor volutpat. Fusce in condimentum nisi. Duis tristique, ex vitae eleifend maximus, lacus libero tincidunt augue, bibendum mollis justo diam vel neque. Phasellus volutpat porttitor enim, luctus aliquam nisi varius et.
+`[Separators]`
+`#This value is what separates each item. Default: |`
+`Item Separator = |`
+`#This value is what separates an item's id and quantity. Default: ;`
+`Quantity Separator = ;`
+`#This value is what separates each command. Default: |`
+`Command Separator = |`
 
-Pellentesque aliquet dignissim pulvinar. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Proin id dolor et ex ornare semper eu quis velit. Vivamus lobortis nibh vel elementum dapibus. Duis accumsan dapibus hendrerit. Cras dapibus nunc eget enim molestie, ut dignissim ligula posuere. Sed vitae dolor ullamcorper, blandit ligula eget, vulputate lectus. Ut euismod nunc sit amet turpis aliquet, at ultrices nulla mattis. Donec sollicitudin ante sed malesuada dictum.
+`[10% Reward]`
+`Items = pixelmon:great_ball;2|pixelmon:ultra_ball;1`
+`Commands = givemoney @player 100`
+`Description = 1x Ultra Ball\n2x Great Balls\n100 PokéDollars`
 
-Nunc a rutrum mi. Pellentesque auctor ultrices enim non vehicula. Nam a nibh at elit consectetur dignissim. Pellentesque viverra, mauris eu sollicitudin auctor, mi nulla pellentesque felis, sed tristique arcu magna eget nunc. Vivamus in arcu mollis, venenatis ante a, laoreet sem. Aenean at scelerisque diam. Suspendisse semper, nisi a dignissim tristique, elit augue pulvinar orci, et hendrerit mauris nibh quis magna. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nam justo leo, semper in nunc sit amet, convallis lacinia mauris.
+`[20% Reward]`
+`Items = pixelmon:quick_ball;2|pixelmon:ultra_ball;2|minecraft:diamond;5`
+`Commands = givemoney @player 200|pokegive @player random`
+`Description = 2x Ultra Balls\n2x Quick Balls\n5x Diamonds\n200 PokéDollars\n1x Random Pokémon`
 
-Sed ultricies malesuada leo, sed elementum nunc rhoncus quis. Quisque porta convallis fringilla. Fusce vel magna magna. Vestibulum ac lacinia urna. Vivamus quis tincidunt mauris, at tincidunt ipsum. Fusce sit amet egestas dui. Phasellus consectetur mattis lacinia. Nullam neque nunc, aliquet sed placerat non, consequat tempor tortor. Suspendisse eget augue eget libero bibendum commodo at eget lacus. Donec a nisi vel velit dignissim vestibulum. Mauris rhoncus, mi ut dignissim consectetur, ligula purus venenatis ipsum, eu rutrum tortor nisl tincidunt massa. Ut euismod massa at maximus congue.
+`[30% Reward]`
+`Items = pixelmon:lucky_egg;1|pixelmon:beast_ball;1`
+`Commands = givemoney @player 300|pokegive @player random|pokegive @player random`
+`Description = 1x Lucky Egg\n1x Beast Ball\n300 PokéDollars\n2x Random Pokémon`
 
-In scelerisque enim ut turpis semper, a finibus ligula hendrerit. Nulla tellus lectus, rhoncus eu odio quis, posuere porta metus. Maecenas vehicula sem leo, tempor egestas nulla egestas ac. Proin elit nulla, eleifend quis turpis vitae, tristique egestas risus. Proin mattis pulvinar nisl. Suspendisse eget ex vitae nunc ultricies sagittis. Ut ut semper mi, sit amet consectetur turpis. Donec quis fermentum neque, in mollis ante.
+`[40% Reward]`
+`Items = pixelmon:exp_share;1|pixelmon:beast_ball;1`
+`Commands = givemoney @player 400|pokegive @player random|pokegive @player random`
+`Description = 1x Exp Share\n1x Beast Ball\n400 PokéDollars\n2x Random Pokémon`
+
+`[50% Reward]`
+`Items = pixelmon:exp_all;1|pixelmon:master_ball;1`
+`Commands = givemoney @player 500|pokegive @player random|pokegive @player random`
+`Description = 1x Exp All\n1x Master Ball\n500 PokéDollars\n2x Random Pokémon`
+
+`[60% Reward]`
+`Items = pixelmon:destiny_knot;1|pixelmon:master_ball;1`
+`Commands = givemoney @player 600|pokegive @player random|pokegive @player random`
+`Description = 1x Destiny Knot\n1x Master Ball\n600 PokéDollars\n3x Random Pokémon`
+
+`[70% Reward]`
+`Items = pixelmon:ranch_upgrade;2|pixelmon:master_ball;1`
+`Commands = givemoney @player 700|pokegive @player random|pokegive @player random|pokegive @player random`
+`Description = 2x Ranch Upgrades\n1x Master Ball\n700 PokéDollars\n3x Random Pokémon`
+
+`[80% Reward]`
+`Items = pixelmon:ranch_upgrade;5|pixelmon:master_ball;1`
+`Commands = givemoney @player 800|pokegive @player random|`
+`Description = 5x Ranch Upgrades\n1x Master Ball\n800 PokéDollars\n3x Random Pokémon`
+
+`[90% Reward]`
+`Items = pixelmon:ranch_upgrade;10|pixelmon:master_ball;1`
+`Commands = givemoney @player 900|pokegive @player random|pokegive @player random|pokegive @player random`
+`Description = 10x Ranch Upgrade\n1x Master Ball\n900 PokéDollars\n3x Random Pokémon`
+
+`[100% Reward]`
+`Items = pixelmon:master_ball;10|pixelmon:rare_candy;100`
+`Commands = givemoney @player 10000`
+`Description = 10x Master Balls\n100x Rare Candies\n10000 PokéDollars`
+
