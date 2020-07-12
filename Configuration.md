@@ -1,4 +1,5 @@
-```[Separators]
+```Ini
+[Separators]
 #This value is what separates each item. Default: |
 Item Separator = |
 #This value is what separates an item's id and quantity. Default: ;
