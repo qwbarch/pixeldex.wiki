@@ -56,6 +56,17 @@ Description = 10x Ranch Upgrade\n1x Master Ball\n900 PokéDollars\n3x Random Pok
 [100% Reward]
 Items = pixelmon:master_ball;10|pixelmon:rare_candy;100
 Commands = givemoney @player 10000
-Description = 10x Master Balls\n100x Rare Candies\n10000 PokéDollars```\
-
-d
+Description = 10x Master Balls\n100x Rare Candies\n10000 PokéDollars
+```
+\
+\
+Let's take a look at an example item reward.
+```Ini
+[70% Reward]
+Items = pixelmon:ranch_upgrade;2|pixelmon:master_ball;1
+Commands = givemoney @player 700|pokegive @player random|pokegive @player random|pokegive @player random
+Description = 2x Ranch Upgrades\n1x Master Ball\n700 PokéDollars\n3x Random Pokémon
+```
+Items are listed as its item-id + quantity. 
+; is the default separator that splits the item-id and quantity.
+| is the default separator that splits each item's entry.
