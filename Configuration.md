@@ -1,4 +1,4 @@
-### Default pixeldex.ini
+### Default configuration
 ```Ini
 [Separators]
 #This value is what separates each item. Default: |
