@@ -76,3 +76,5 @@ Use @player as a placeholder for the player's name.\
 \
 Items are verified during run-time if the id exists. Commands however are not verified so make sure the commands are valid.\
 If you don't want to give out any items or commands for a reward tier, simply comment it (add a # at the front), or delete the line.
+
+The reward description is used when a player uses /pd rewards <tier>
